@@ -1,0 +1,493 @@
+{
+  "round": 3,
+  "phase": "action",
+  "ps": [
+    {
+      "i": 0,
+      "f": 7,
+      "vp": 29,
+      "tools": 8,
+      "coins": 3,
+      "sch": 1,
+      "magic": [
+        0,
+        10,
+        2
+      ],
+      "science": [
+        3,
+        1,
+        5,
+        1
+      ],
+      "books": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sail": 1,
+      "terraform": 0,
+      "used": [],
+      "keys": 0,
+      "cities": [],
+      "inv": [],
+      "skills": [
+        0
+      ],
+      "palace": 0,
+      "annex": 0,
+      "plan": 5,
+      "home": "L",
+      "bonus": 6
+    },
+    {
+      "i": 1,
+      "f": 8,
+      "vp": 29,
+      "tools": 4,
+      "coins": 7,
+      "sch": 2,
+      "magic": [
+        0,
+        10,
+        2
+      ],
+      "science": [
+        4,
+        3,
+        0,
+        4
+      ],
+      "books": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "sail": 2,
+      "terraform": 0,
+      "used": [],
+      "keys": 0,
+      "cities": [],
+      "inv": [],
+      "skills": [
+        1,
+        0
+      ],
+      "palace": 0,
+      "annex": 0,
+      "home": "W",
+      "bonus": 3,
+      "plan": 8
+    },
+    {
+      "i": 2,
+      "f": 6,
+      "vp": 30,
+      "tools": 2,
+      "coins": 12,
+      "sch": 3,
+      "magic": [
+        0,
+        10,
+        2
+      ],
+      "science": [
+        4,
+        3,
+        3,
+        3
+      ],
+      "books": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sail": 1,
+      "terraform": 1,
+      "used": [],
+      "keys": 1,
+      "cities": [
+        4
+      ],
+      "inv": [],
+      "skills": [
+        0,
+        1
+      ],
+      "palace": 0,
+      "annex": 0,
+      "bonus": 1,
+      "home": "D",
+      "plan": 15
+    },
+    {
+      "i": 3,
+      "f": 1,
+      "vp": 23,
+      "tools": 7,
+      "coins": 6,
+      "sch": 1,
+      "magic": [
+        0,
+        11,
+        1
+      ],
+      "science": [
+        7,
+        3,
+        0,
+        2
+      ],
+      "books": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "sail": 1,
+      "terraform": 0,
+      "used": [],
+      "keys": 0,
+      "cities": [],
+      "inv": [],
+      "skills": [
+        0,
+        2
+      ],
+      "palace": 0,
+      "annex": 0,
+      "home": "S",
+      "bonus": 9,
+      "plan": 2
+    }
+  ],
+  "order": [
+    2,
+    1,
+    0,
+    3
+  ],
+  "passed": [],
+  "rounds": [
+    5,
+    11,
+    6,
+    1,
+    2,
+    4
+  ],
+  "extra": [
+    "edge",
+    3
+  ],
+  "bridges": [
+    {
+      "a": "E7",
+      "b": "F4",
+      "i": 0
+    },
+    {
+      "a": "F6",
+      "b": "H9",
+      "i": 3
+    },
+    {
+      "a": "F5",
+      "b": "H7",
+      "i": 3
+    }
+  ],
+  "used": [],
+  "b": {
+    "E7": {
+      "i": 0,
+      "t": "s",
+      "neutral": false,
+      "annex": false,
+      "city": false
+    },
+    "E8": {
+      "i": 1,
+      "t": "s",
+      "neutral": false,
+      "annex": false,
+      "city": false
+    },
+    "F6": {
+      "i": 3,
+      "t": "s",
+      "neutral": false,
+      "annex": false,
+      "city": false
+    },
+    "H10": {
+      "i": 3,
+      "t": "w",
+      "neutral": false,
+      "annex": false,
+      "city": false
+    },
+    "H6": {
+      "i": 1,
+      "t": "s",
+      "neutral": false,
+      "annex": false,
+      "city": false
+    },
+    "C2": {
+      "i": 0,
+      "t": "w",
+      "neutral": false,
+      "annex": false,
+      "city": false
+    },
+    "H5": {
+      "i": 2,
+      "t": "u",
+      "neutral": false,
+      "annex": false,
+      "city": true
+    },
+    "A2": {
+      "i": 0,
+      "t": "w",
+      "neutral": false,
+      "annex": false,
+      "city": false
+    },
+    "I6": {
+      "i": 2,
+      "t": "g",
+      "neutral": false,
+      "annex": false,
+      "city": true
+    },
+    "C7": {
+      "i": 1,
+      "t": "w",
+      "neutral": false,
+      "annex": false,
+      "city": false
+    },
+    "G5": {
+      "i": 2,
+      "t": "s",
+      "neutral": false,
+      "annex": false,
+      "city": true
+    },
+    "E2": {
+      "i": 0,
+      "t": "w",
+      "neutral": false,
+      "annex": false,
+      "city": false
+    },
+    "G1": {
+      "i": 0,
+      "t": "w",
+      "neutral": false,
+      "annex": false,
+      "city": false
+    },
+    "F5": {
+      "i": 3,
+      "t": "w",
+      "neutral": false,
+      "annex": false,
+      "city": false
+    },
+    "H7": {
+      "i": 3,
+      "t": "w",
+      "neutral": false,
+      "annex": false,
+      "city": false
+    }
+  },
+  "terrain": {
+    "A1": "L",
+    "A2": "L",
+    "A3": "S",
+    "A4": "P",
+    "A5": "W",
+    "A6": "M",
+    "A7": "L",
+    "A8": "S",
+    "A9": "P",
+    "A10": "D",
+    "B1": "M",
+    "B2": "F",
+    "B3": "L",
+    "B4": "F",
+    "B5": "D",
+    "B6": "F",
+    "B7": "M",
+    "B8": "L",
+    "B9": "S",
+    "C1": "W",
+    "C2": "L",
+    "C3": "S",
+    "C4": "M",
+    "C5": "P",
+    "C6": "S",
+    "C7": "W",
+    "C8": "W",
+    "D1": "D",
+    "D2": "M",
+    "D3": "W",
+    "D4": "D",
+    "D5": "W",
+    "D6": "S",
+    "D7": "P",
+    "D8": "M",
+    "D9": "F",
+    "E1": "P",
+    "E2": "L",
+    "E3": "P",
+    "E4": "D",
+    "E5": "F",
+    "E6": "M",
+    "E7": "L",
+    "E8": "W",
+    "E9": "D",
+    "E10": "P",
+    "F1": "S",
+    "F2": "L",
+    "F3": "M",
+    "F4": "D",
+    "F5": "S",
+    "F6": "S",
+    "F7": "L",
+    "F8": "W",
+    "G1": "L",
+    "G2": "P",
+    "G3": "S",
+    "G4": "F",
+    "G5": "D",
+    "H1": "D",
+    "H2": "L",
+    "H3": "W",
+    "H4": "S",
+    "H5": "D",
+    "H6": "W",
+    "H7": "S",
+    "H8": "L",
+    "H9": "F",
+    "H10": "S",
+    "I1": "F",
+    "I2": "M",
+    "I3": "W",
+    "I4": "D",
+    "I5": "M",
+    "I6": "D",
+    "I7": "L",
+    "I8": "F",
+    "I9": "M",
+    "I10": "W",
+    "I11": "D",
+    "I12": "P"
+  },
+  "pool": [
+    {
+      "id": 5,
+      "coins": 1
+    },
+    {
+      "id": 2,
+      "coins": 1
+    },
+    {
+      "id": 4,
+      "coins": 1
+    }
+  ],
+  "shelf": [
+    {
+      "id": 10,
+      "disc": [
+        0
+      ],
+      "row": 2
+    },
+    {
+      "id": 13,
+      "disc": [
+        1
+      ],
+      "row": 2
+    },
+    {
+      "id": 7,
+      "disc": [
+        2
+      ],
+      "row": 2
+    },
+    {
+      "id": 4,
+      "disc": [
+        3
+      ],
+      "row": 2
+    },
+    {
+      "id": 0,
+      "disc": [
+        0
+      ],
+      "row": 3
+    },
+    {
+      "id": 9,
+      "disc": [
+        1
+      ],
+      "row": 3
+    },
+    {
+      "id": 14,
+      "disc": [
+        2
+      ],
+      "row": 3
+    },
+    {
+      "id": 5,
+      "disc": [
+        3
+      ],
+      "row": 3
+    },
+    {
+      "id": 15,
+      "disc": [
+        0,
+        1
+      ],
+      "row": 1
+    },
+    {
+      "id": 11,
+      "disc": [
+        2,
+        3
+      ],
+      "row": 1
+    }
+  ],
+  "bookActions": [
+    3,
+    4,
+    0
+  ],
+  "deployed": [
+    1,
+    1,
+    0,
+    1
+  ]
+}

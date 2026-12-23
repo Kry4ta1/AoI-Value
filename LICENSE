@@ -1,0 +1,39 @@
+AoI Value
+Copyright (c) 2026 Kry4ta1
+https://github.com/Kry4ta1/AoI-Value
+
+This repository uses separate licenses for software and other material.
+Each license covers only the rights the licensor is authorized to grant.
+
+Software
+--------
+The files encode.mjs, predict.mjs and train.py, as well as the code
+examples in README.md, are licensed under the PolyForm Noncommercial
+License 1.0.0. The terms are incorporated by reference and available at
+https://polyformproject.org/licenses/noncommercial/1.0.0
+
+Required Notice: Copyright (c) 2026 Kry4ta1 (https://github.com/Kry4ta1/AoI-Value)
+
+Weights, examples, data and documentation
+----------------------------------------
+The files weights.json, board.json, example.json, sample.jsonl and the
+original text of README.md are licensed under the Creative Commons
+Attribution-NonCommercial 4.0 International license (CC BY-NC 4.0).
+https://creativecommons.org/licenses/by-nc/4.0/
+https://creativecommons.org/licenses/by-nc/4.0/legalcode.en
+
+When sharing this material, credit Kry4ta1, identify AoI Value, link to
+the source and the license, and indicate any changes as applicable.
+
+Excluded material
+-----------------
+The gameplay screenshot in assets/round-5.jpg is included for illustration
+only. The licenses above grant no rights in the screenshot, third-party
+artwork, trademarks or other third-party content. Rights remain with the
+respective holders. This is an unofficial community project.
+
+Commercial licensing
+---------------------
+For commercial use outside the permissions of the applicable license,
+obtain separate authorization from the relevant rights holders in advance.
+Contact Kry4ta1 through the repository for licensing inquiries.
